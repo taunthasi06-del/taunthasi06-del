@@ -1,16 +1,13 @@
-## Hi there 👋
+# Xin chào, mình là Dylan
 
-<!--
-**taunthasi06-del/taunthasi06-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Chào mừng bạn đến với GitHub của mình.
+Đây là nơi mình lưu trữ và chia sẻ các dự án cá nhân.
 
-Here are some ideas to get you started:
+## Về mình
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Đang xây dựng và sắp xếp các dự án trên GitHub
+- Quan tâm đến công nghệ và luôn sẵn sàng học hỏi điều mới
+
+## Liên hệ
+
+- GitHub: @taunthasi06-del
